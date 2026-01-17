@@ -14,7 +14,7 @@ A responsive landing page for the Simplilearn Executive Roundtable event, built 
 
 ## Verification Proof
 **Airtable Integration**: Form submissions successfully recorded.
-![Airtable Proof](/airtable-proof.png)
+![Airtable Proof](public/airtable-proof.png)
 
 ## Getting Started
 
