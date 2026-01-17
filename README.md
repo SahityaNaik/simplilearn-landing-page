@@ -2,6 +2,8 @@
 
 A responsive landing page for the Simplilearn Executive Roundtable event, built with Next.js and Tailwind CSS.
 
+**Live Demo**: [View Deployment](https://simplilearn-landing-page-sepia.vercel.app/)
+
 ## Features
 - **Responsive Layout**: Customized layouts for Desktop (`md:`) and Mobile views.
 - **Typography**: Uses `Satoshi` font via CDN.
